@@ -1,0 +1,26 @@
+/* custom styles for InventorIA */
+:root {
+    --primary-color: #0d6efd;
+    --sidebar-bg: #212529;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+/* Transiciones suaves para botones y enlaces */
+.btn, .nav-link {
+    transition: all 0.3s ease;
+}
+
+/* Estilos para tablas */
+.table-container {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
